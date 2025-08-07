@@ -1,0 +1,9 @@
+# Python venv
+backend/venv/
+
+# Node modules
+frontend/node_modules/
+
+# Environment / settings
+.env
+.vscode/
